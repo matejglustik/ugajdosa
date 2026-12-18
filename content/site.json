@@ -1,0 +1,160 @@
+{
+  "name": "U Gajdoša",
+  "subtitle": "TRADIČNÁ KOLIBA",
+  "hero_title": "Sadnite si.\nSte doma.",
+  "hero_text": "Poctivé slovenské jedlá, drevenica plná tepla a pokoj, aký nájdete len na Orave.",
+  "hero_image": "assets/images/koliba.webp",
+  "story_title": "Dobré jedlo spája.",
+  "story_text": "U Gajdoša sa čas ráta inak. Pri drevenom stole a teplom krbe si vychutnáte tradičné slovenské jedlá. Naša kuchyňa sa vracia k jednoduchým surovinám, tradičným receptom a pohostinnosti, aká patrí k Orave.",
+  "story_image": "assets/images/jedalen.webp",
+  "hours": "Pondelok – štvrtok: 11:00 – 21:00\nPiatok – sobota: 11:00 – 22:00\nNedeľa: 11:00 – 20:00",
+  "location": "Orava, Slovensko",
+  "menu": [
+    {
+      "name": "Bryndzové halušky",
+      "category": "Hlavné jedlá",
+      "description": "Zemiakové halušky, ovčia bryndza, opečená slaninka",
+      "price": 9.9,
+      "weight": "350 g",
+      "allergens": "1, 7",
+      "image": "assets/images/halusky-nove.webp",
+      "featured": true
+    },
+    {
+      "name": "Pečené bravčové koleno",
+      "category": "Hlavné jedlá",
+      "description": "Pomaly pečené koleno, kyslá kapusta, pečené zemiaky",
+      "price": 17.9,
+      "weight": "650 g",
+      "allergens": "",
+      "image": "assets/images/koleno-nove.webp",
+      "featured": true
+    },
+    {
+      "name": "Bryndzové pirohy",
+      "category": "Hlavné jedlá",
+      "description": "Domáce pirohy, bryndza, kyslá smotana, slaninka",
+      "price": 10.9,
+      "weight": "350 g",
+      "allergens": "1, 3, 7",
+      "image": "assets/images/pirohy-nove.webp",
+      "featured": true
+    },
+    {
+      "name": "Strapačky s kapustou",
+      "category": "Hlavné jedlá",
+      "description": "Zemiakové halušky, dusená kyslá kapusta, slaninka",
+      "price": 8.9,
+      "weight": "350 g",
+      "allergens": "1",
+      "image": "",
+      "featured": false
+    },
+    {
+      "name": "Oravská kapustnica",
+      "category": "Polievky",
+      "description": "Kyslá kapusta, údené mäso, klobása a huby",
+      "price": 5.2,
+      "weight": "330 ml",
+      "allergens": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "name": "Cesnačka v chlebe",
+      "category": "Polievky",
+      "description": "Cesnakový vývar, zemiaky, chrumkavý chlieb",
+      "price": 5.9,
+      "weight": "330 ml",
+      "allergens": "1",
+      "image": "",
+      "featured": false
+    },
+    {
+      "name": "Domáci slepačí vývar",
+      "category": "Polievky",
+      "description": "Koreňová zelenina a rezance",
+      "price": 4.2,
+      "weight": "330 ml",
+      "allergens": "1, 3, 9",
+      "image": "",
+      "featured": false
+    },
+    {
+      "name": "Šúľance s makom",
+      "category": "Dezerty",
+      "description": "Zemiakové šúľance, mletý mak, maslo",
+      "price": 6.5,
+      "weight": "250 g",
+      "allergens": "1, 7",
+      "image": "",
+      "featured": false
+    },
+    {
+      "name": "Jablková štrúdľa",
+      "category": "Dezerty",
+      "description": "Jablká, škorica a vanilková omáčka",
+      "price": 5.2,
+      "weight": "180 g",
+      "allergens": "1, 3, 7",
+      "image": "",
+      "featured": false
+    },
+    {
+      "name": "Domáca malinovka",
+      "category": "Nápoje",
+      "description": "Maliny, citrón a mäta",
+      "price": 3.9,
+      "weight": "400 ml",
+      "allergens": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "name": "Kofola",
+      "category": "Nápoje",
+      "description": "Čapovaná klasika",
+      "price": 2.2,
+      "weight": "300 ml",
+      "allergens": "",
+      "image": "",
+      "featured": false
+    },
+    {
+      "name": "Bylinkový čaj",
+      "category": "Nápoje",
+      "description": "Výber horských bylín",
+      "price": 2.8,
+      "weight": "250 ml",
+      "allergens": "",
+      "image": "",
+      "featured": false
+    }
+  ],
+  "gallery": [
+    {
+      "image": "assets/images/jedalen.webp",
+      "caption": "Pri spoločnom stole"
+    },
+    {
+      "image": "assets/images/terasa.webp",
+      "caption": "Večer na terase"
+    },
+    {
+      "image": "assets/images/koliba.webp",
+      "caption": "Domov medzi kopcami"
+    },
+    {
+      "image": "assets/images/halusky-nove.webp",
+      "caption": "Halušky s bryndzou"
+    },
+    {
+      "image": "assets/images/koleno-nove.webp",
+      "caption": "Pečené koleno"
+    },
+    {
+      "image": "assets/images/pirohy-nove.webp",
+      "caption": "Domáce pirohy"
+    }
+  ]
+}

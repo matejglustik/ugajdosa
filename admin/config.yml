@@ -1,0 +1,44 @@
+backend:
+  name: github
+  repo: matejglustik/ugajdosa
+  branch: main
+media_folder: assets/images
+public_folder: assets/images
+locale: sk
+collections:
+  - name: site
+    label: Obsah webu
+    files:
+      - name: restaurant
+        label: Reštaurácia a jedálny lístok
+        file: content/site.json
+        format: json
+        fields:
+          - {label: Názov, name: name, widget: string}
+          - {label: Podnadpis, name: subtitle, widget: string}
+          - {label: Úvodný nadpis, name: hero_title, widget: text}
+          - {label: Úvodný text, name: hero_text, widget: text}
+          - {label: Úvodná fotografia, name: hero_image, widget: image}
+          - {label: O nás - nadpis, name: story_title, widget: string}
+          - {label: O nás - text, name: story_text, widget: text}
+          - {label: O nás - fotografia, name: story_image, widget: image}
+          - {label: Otváracie hodiny, name: hours, widget: text}
+          - {label: Lokalita, name: location, widget: string}
+          - label: Jedálny lístok
+            name: menu
+            widget: list
+            fields:
+              - {label: Názov jedla, name: name, widget: string}
+              - {label: Kategória, name: category, widget: string}
+              - {label: Popis, name: description, widget: text}
+              - {label: Cena, name: price, widget: number, value_type: float, min: 0}
+              - {label: Gramáž, name: weight, widget: string}
+              - {label: Alergény, name: allergens, widget: string, required: false}
+              - {label: Fotografia, name: image, widget: image, required: false}
+              - {label: Odporúčané jedlo, name: featured, widget: boolean, default: false}
+          - label: Galéria
+            name: gallery
+            widget: list
+            fields:
+              - {label: Fotografia, name: image, widget: image}
+              - {label: Popis, name: caption, widget: string}
